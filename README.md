@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @pharmaw
+- 👋 Hi, I’m Luca EA8DJR
 - 👀 I’m interested in Ham radio
 - 🌱 I’m currently learning Linux and Ham radio projects
 - 💞️ I’m looking to collaborate on ...
